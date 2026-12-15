@@ -1,0 +1,29 @@
+# Build output
+.gradle/
+.kotlin/
+build/
+release/
+*.apk
+*.aab
+*.sha256
+*.idsig
+
+# Machine-specific
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Signing keys and passwords never go in git
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+password*.txt
+
+# Adapter logs and drive logs
+elm-logs/
+*.log
+drive-logs*/

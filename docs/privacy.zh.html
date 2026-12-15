@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBD Bridge 隐私政策</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 17px/1.7 system-ui, "Microsoft YaHei", "PingFang SC", sans-serif; max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.25; }
+h2 { font-size: 1.15rem; margin-top: 2rem; }
+</style>
+</head>
+<body>
+<h1>OBD Bridge 隐私政策</h1>
+<p lang="en"><a href="privacy.html">English</a></p>
+<p>本中文版本为译文，如与英文版本不一致，以英文版本为准。</p>
+<p>更新时间：2026年12月15日</p>
+<p>OBD Bridge 由 UsuCap.io 开发。本政策适用于 Android 版 OBD Bridge 应用。</p>
+<h2>简要说明</h2>
+<p>OBD Bridge 在您的手机上运行。它没有账号、没有广告，也不做使用统计，不会把任何关于您或您车辆的信息发送给开发者或其他任何人。它唯一会联网的功能是可选的更新检查：向 GitHub 询问是否有新版本。</p>
+<h2>应用使用哪些信息，以及原因</h2>
+<p>车辆数据：车速、发动机转速、油量、温度、电瓶电压等数值，从您的 OBD 适配器读取，用于在手机和眼镜上显示。应用不会向车辆读取车辆识别码（VIN）。</p>
+<p>蓝牙设备：附近和已配对设备的名称与地址，用于列出设备供您选择适配器。应用只记住您选择的适配器。它从不利用蓝牙判断您的位置，也不申请位置权限。</p>
+<p>车辆参数：燃料类型、排量、油箱容积和典型油耗，以及 OBD HUD 小程序发送的车辆名称（如有）。这些信息用于估算续航里程。</p>
+<h2>手机上保存的内容</h2>
+<p>您选择的适配器、您的设置和车辆参数、平均油耗，以及您的车辆支持的数据项列表。</p>
+<p>如果您打开“保存适配器日志”（Keep adapter logs），应用还会保存手机与适配器之间的通信内容，其中包括带时间的车辆数据和适配器名称。只保留最近 20 份日志。日志默认关闭，需要您手动打开。</p>
+<p>以上内容都保存在应用自己的存储空间中，不包含在 Android 备份里，卸载应用或清除应用数据时会被删除。</p>
+<h2>谁会收到数据</h2>
+<p>OBD Bridge 运行时，会通过一个无法从手机外部访问的连接，把当前数据提供给同一部手机上的应用。OBD HUD 小程序（运行在 RayNeo AI App 中）就是这样获取数据的。发送的内容包括适配器的蓝牙名称，但从不包括其地址。RayNeo AI App 有自己的隐私政策。</p>
+<p>如果您点按“分享最新日志”（Share the latest log），日志会发送给您选择的应用或联系人。除此之外不会分享任何内容。</p>
+<h2>更新检查</h2>
+<p>OBD Bridge 每天最多一次、且从不在读取车辆数据时，向 GitHub（api.github.com）查询 OBD Bridge 最新版本的版本号。请求中只包含应用名称和版本，例如 OBD-Bridge/1.1.0，不包含车辆数据、设备标识符或任何账号。与访问任何网站一样，GitHub 在应答时会看到您手机的网络地址（IP 地址），这部分适用 GitHub 的隐私声明。</p>
+<p>如果有新版本，应用会显示更新内容，并提供一个按钮，在浏览器中打开发布页面。应用从不自行下载或安装任何内容。</p>
+<p>您可以在“设置”的“更新”（Updates）中关闭自动检查。关闭后，那里的“检查更新”（Check for updates）按钮仍可使用，只在您点按时才检查。</p>
+<h2>权限</h2>
+<p>附近的设备：用于查找并连接适配器。</p>
+<p>通知：用于显示应用正在运行，并提供“停止”按钮。</p>
+<p>网络访问：用于上文所述的手机内部连接，以及更新检查。应用不会将网络用于其他任何用途。</p>
+<h2>您的选择</h2>
+<p>您可以在 Android 设置中拒绝或撤回任何权限，在应用中更改车辆和适配器，并通过清除应用数据或卸载应用删除所有内容。开发者不会从应用收到任何数据，因此无需向开发者申请查询或删除。如果您通过电子邮件寻求支持，您的邮件仅用于回复您。</p>
+<h2>未成年人</h2>
+<p>OBD Bridge 面向驾驶人，并非针对儿童设计。</p>
+<h2>变更与联系方式</h2>
+<p>本政策如有变更，将以新的日期发布。如有疑问，请联系：<a href="mailto:hello@usucap.io">hello@usucap.io</a></p>
+</body>
+</html>

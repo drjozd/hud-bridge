@@ -1,0 +1,23 @@
+<!--
+  Copyright 2026 UsuCap.io
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="4.60" android:strokeLineCap="round" android:pathData="M31,64A23,23 0,0 1,77 64" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2.07" android:strokeLineCap="round" android:pathData="M39.28,48.63L39.28,64.00" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2.07" android:strokeLineCap="round" android:pathData="M46.64,44.51L46.64,64.00" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2.07" android:strokeLineCap="round" android:pathData="M69.64,49.44L69.64,64.00" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="4.60" android:strokeLineCap="round" android:pathData="M25.94,64.00L82.06,64.00" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="4.14" android:strokeLineCap="round" android:pathData="M54.00,61.24L63.00,49.27" />
+</vector>

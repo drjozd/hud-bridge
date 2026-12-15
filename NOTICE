@@ -1,0 +1,15 @@
+OBD Bridge
+Copyright 2026 UsuCap.io
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The APK also contains these third-party libraries, each under the Apache License, Version 2.0:
+
+- AndroidX (Core, Activity, Lifecycle) and Jetpack Compose (UI, Foundation, Material 3),
+  Copyright The Android Open Source Project
+- Kotlin standard library and kotlinx.coroutines, Copyright JetBrains s.r.o. and Kotlin Programming Language contributors
+
+The unit tests (not part of the APK) also use JUnit 4 (Eclipse Public License 1.0) and JSON-java (public domain).
+
+OBD Bridge is not made or endorsed by RayNeo, Elm Electronics or any car maker. ELM327 is a product of
+Elm Electronics. Names of other products belong to their owners.
