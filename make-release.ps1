@@ -16,8 +16,9 @@
 #
 #   powershell -ExecutionPolicy Bypass -File .\make-release.ps1
 #
-# The first run creates the release key and asks you to choose its password. Later runs ask for that password again.
-# The password is never written to disk. The key lives outside this project, in %USERPROFILE%\keys\hud-bridge.
+# The key lives in %USERPROFILE%\keys\hud-bridge with password.txt beside it, like the Panko key; the script reads it
+# from there. Without password.txt it asks for the password. With no key at all, it creates one and asks you to
+# choose a password, which it does not save.
 # Keep a copy of the key file and its password somewhere other than this PC: without them no update can be signed,
 # and Android refuses to install an update signed with a different key over the old app.
 
@@ -25,6 +26,7 @@ $ErrorActionPreference = 'Stop'
 $keyDir = Join-Path $env:USERPROFILE 'keys\hud-bridge'
 $key = Join-Path $keyDir 'hud-bridge-release.jks'
 $alias = 'hud-bridge'
+$passFile = Join-Path $keyDir 'password.txt'
 $outDir = Join-Path $PSScriptRoot 'release'
 
 if ($key.StartsWith($PSScriptRoot, [System.StringComparison]::OrdinalIgnoreCase)) { throw 'The key must not live inside the project.' }
@@ -54,7 +56,10 @@ $version = (Select-String -Path (Join-Path $PSScriptRoot 'app\build.gradle.kts')
 if (-not $version) { throw 'No versionName found in app\build.gradle.kts.' }
 
 try {
-    if (Test-Path $key) {
+    if ((Test-Path $key) -and (Test-Path $passFile)) {
+        # Same layout as the Panko key: the password sits beside the key, outside git and outside OneDrive.
+        $env:HUD_BRIDGE_STORE_PASSWORD = (Get-Content -Raw $passFile).Trim()
+    } elseif (Test-Path $key) {
         $env:HUD_BRIDGE_STORE_PASSWORD = Read-Password 'Password of the HUD Bridge release key'
     } else {
         Write-Host "No release key yet, so this creates one at $key"
