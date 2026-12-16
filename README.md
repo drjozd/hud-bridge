@@ -1,6 +1,6 @@
-# OBD Bridge
+# HUD Bridge
 
-OBD Bridge is a small Android app. It reads your car through a cheap ELM327 Bluetooth adapter and passes speed, revs,
+HUD Bridge is a small Android app. It reads your car through a cheap ELM327 Bluetooth adapter and passes speed, revs,
 fuel and temperatures to [OBD HUD](https://usucap.io), my mini app for RayNeo iO glasses, on the same phone. The glasses
 can't talk to Bluetooth adapters themselves, so this app does it for them.
 
@@ -16,13 +16,13 @@ car is nearby.
 
 ## Install
 
-1. On your phone, open the [latest release](https://github.com/drjozd/obd-bridge/releases/latest) and download
-   `OBD-Bridge-<version>.apk`.
+1. On your phone, open the [latest release](https://github.com/drjozd/hud-bridge/releases/latest) and download
+   `HUD-Bridge-<version>.apk`.
 2. Open the file. Android asks whether your browser may install apps: allow it for this one install, then switch it
    off again if you like.
-3. Open OBD Bridge, pick your adapter and tap Start.
+3. Open HUD Bridge, pick your adapter and tap Start.
 
-A newer version installs over the old one and keeps your settings. If you have a copy of OBD Bridge from somewhere else,
+A newer version installs over the old one and keeps your settings. If you have a copy of HUD Bridge from somewhere else,
 signed with a different key, Android refuses the update: uninstall that copy first.
 
 ## Check the download
@@ -32,21 +32,21 @@ Each release has a `.sha256` file next to the APK. To compare it with your downl
 On Windows, in PowerShell:
 
 ```powershell
-Get-FileHash .\OBD-Bridge-1.1.0.apk -Algorithm SHA256
+Get-FileHash .\HUD-Bridge-1.1.0.apk -Algorithm SHA256
 ```
 
 On Linux or macOS, with both files in one folder:
 
 ```sh
-sha256sum -c OBD-Bridge-1.1.0.apk.sha256
+sha256sum -c HUD-Bridge-1.1.0.apk.sha256
 ```
 
 The two numbers must match. If they don't, delete the file and download it again from the release page.
 
 ## Updates
 
-Once a day at most, OBD Bridge asks GitHub for the number of its latest release. It only does this while it isn't
-reading your car, and the request carries the app's name and version (`OBD-Bridge/1.1.0`) and nothing else. If a newer
+Once a day at most, HUD Bridge asks GitHub for the number of its latest release. It only does this while it isn't
+reading your car, and the request carries the app's name and version (`HUD-Bridge/1.1.0`) and nothing else. If a newer
 version is out, the app shows what's new and a button that opens the release page in your browser. It never downloads
 or installs anything by itself.
 
@@ -74,7 +74,7 @@ the key outside this repository.
 
 ## How the glasses get the data
 
-While it runs, OBD Bridge listens on `127.0.0.1:35100`, inside the phone only, and sends one line of JSON per reading,
+While it runs, HUD Bridge listens on `127.0.0.1:35100`, inside the phone only, and sends one line of JSON per reading,
 for example `{"spd":87,"rpm":2450,"hz":7.9,"st":"OBD: OBDII · multi"}`. OBD HUD connects there. `BridgeProtocol.kt` has
 the details.
 
@@ -97,4 +97,4 @@ The page lists registered charities, and the money goes to them, not to me.
 Copyright 2026 UsuCap.io. Licensed under the [Apache License, Version 2.0](LICENSE). See [NOTICE](NOTICE) for the
 libraries inside the APK.
 
-OBD Bridge is not made or endorsed by RayNeo, Elm Electronics or any car maker.
+HUD Bridge is not made or endorsed by RayNeo, Elm Electronics or any car maker.

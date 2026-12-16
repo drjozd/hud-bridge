@@ -90,7 +90,7 @@ data class Release(val tag: String, val notes: String, val url: String) {
 }
 
 /**
- * Asks GitHub whether a newer OBD Bridge is out. That is the app's only use of the internet.
+ * Asks GitHub whether a newer HUD Bridge is out. That is the app's only use of the internet.
  *
  * The request carries the app's version in the User-Agent and nothing else: no car data, no identifiers. It never
  * downloads or installs anything; a newer version shows its notes and a button to open its page in the browser.
@@ -174,7 +174,7 @@ object Updates {
             c.connectTimeout = TIMEOUT_MS
             c.readTimeout = TIMEOUT_MS
             c.useCaches = false
-            c.setRequestProperty("User-Agent", "OBD-Bridge/${BuildConfig.VERSION_NAME}")
+            c.setRequestProperty("User-Agent", "HUD-Bridge/${BuildConfig.VERSION_NAME}")
             c.setRequestProperty("Accept", "application/vnd.github+json")
             return when (c.responseCode) {
                 200 -> {

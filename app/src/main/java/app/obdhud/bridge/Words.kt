@@ -35,9 +35,9 @@ object Words {
         is ConnState.Connecting -> Status("Connecting to ${st.device}", "This usually takes a few seconds.", Tone.BUSY)
         is ConnState.Initializing -> Status("Talking to your car", "The first answer can take up to 30 seconds.", Tone.BUSY)
         is ConnState.Connected -> Status("Connected to your car", "Reading through ${st.device}.", Tone.GOOD)
-        ConnState.NeedsPermission -> Status("Bluetooth isn't allowed", "Allow Nearby devices so OBD Bridge can reach your adapter.", Tone.PROBLEM, Fix.GRANT_PERMISSION)
+        ConnState.NeedsPermission -> Status("Bluetooth isn't allowed", "Allow Nearby devices so HUD Bridge can reach your adapter.", Tone.PROBLEM, Fix.GRANT_PERMISSION)
         is ConnState.Error -> when (st.kind) {
-            ErrorKind.BLUETOOTH_OFF -> Status("Bluetooth is off", "Turn it on and OBD Bridge carries on by itself.", Tone.PROBLEM, Fix.TURN_ON_BLUETOOTH)
+            ErrorKind.BLUETOOTH_OFF -> Status("Bluetooth is off", "Turn it on and HUD Bridge carries on by itself.", Tone.PROBLEM, Fix.TURN_ON_BLUETOOTH)
             ErrorKind.NO_ADAPTER -> Status("No adapter found", "Plug it in, turn the ignition on, then choose it from the list.", Tone.PROBLEM, Fix.CHOOSE_ADAPTER)
             ErrorKind.ADAPTER_UNREACHABLE -> Status("Your adapter isn't answering", "Check that it's plugged in, the ignition is on and no other app is using it. Still trying.", Tone.PROBLEM, Fix.CHOOSE_ADAPTER)
             ErrorKind.CAR_SILENT -> Status("The adapter works, but the car isn't answering", "Turn the ignition on. Some cars only answer with the engine running. Still trying.", Tone.PROBLEM)

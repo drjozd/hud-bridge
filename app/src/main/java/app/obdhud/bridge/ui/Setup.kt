@@ -42,7 +42,7 @@ fun Welcome(onNext: () -> Unit, onPrivacy: () -> Unit) = Page(
         Node(R.drawable.ic_glasses, "Glasses", true)
     }
     Headline("Your car's data, on your glasses")
-    Body("OBD Bridge reads speed, revs, fuel and more from a Bluetooth OBD adapter and passes them to OBD HUD on RayNeo iO glasses.")
+    Body("HUD Bridge reads speed, revs, fuel and more from a Bluetooth OBD adapter and passes them to OBD HUD on RayNeo iO glasses.")
     Section("You need")
     Body("An ELM327 Bluetooth adapter in your car's OBD port, usually under the dash on the driver's side.")
     Body("The OBD HUD mini app, which runs inside the RayNeo AI App on this phone.")
@@ -60,8 +60,8 @@ fun Permissions(blocked: Boolean, actions: Actions, onBack: () -> Unit) = Page(
     Headline("Two permissions")
     Body("Android asks about each one next.")
     RowPanel(R.drawable.ic_bluetooth, "Nearby devices", "Needed to find your OBD adapter and talk to it over Bluetooth.")
-    RowPanel(R.drawable.ic_bell, "Notifications", "Optional. Shows the connection, with a Stop button, while OBD Bridge runs in the background.")
-    Body("OBD Bridge never asks for your location, and it sends nothing about you or your car over the internet. It only goes online to check, once a day, whether a newer version is out. You can switch that off in Settings.")
+    RowPanel(R.drawable.ic_bell, "Notifications", "Optional. Shows the connection, with a Stop button, while HUD Bridge runs in the background.")
+    Body("HUD Bridge never asks for your location, and it sends nothing about you or your car over the internet. It only goes online to check, once a day, whether a newer version is out. You can switch that off in Settings.")
     if (blocked) Warn("Nearby devices is switched off. Open app settings, tap Permissions, then allow Nearby devices.")
 }
 

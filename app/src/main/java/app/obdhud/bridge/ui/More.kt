@@ -46,7 +46,7 @@ fun Settings(actions: Actions, onBack: () -> Unit, go: (Screen) -> Unit) {
     // Google Play: charities only, and nothing is paid or unlocked in the app.
     if (askCause) AlertDialog(
         onDismissRequest = { askCause = false },
-        title = { Text("Leave OBD Bridge?") },
+        title = { Text("Leave HUD Bridge?") },
         text = { Text("This opens a page on usucap.io in your browser, with a list of registered charities. Giving is up to you and changes nothing in the app.") },
         confirmButton = { TextButton({ askCause = false; actions.openCauses() }) { Text("Open browser") } },
         dismissButton = { TextButton({ askCause = false }) { Text("Cancel") } },
@@ -78,7 +78,7 @@ fun Settings(actions: Actions, onBack: () -> Unit, go: (Screen) -> Unit) {
                 Column(Modifier.weight(1f).padding(end = 12.dp)) {
                     Text("Check for updates automatically", fontSize = 17.sp)
                     Text(
-                        "Once a day at most, and never while OBD Bridge is reading your car. It asks GitHub for the latest version number and sends nothing about you or your car.",
+                        "Once a day at most, and never while HUD Bridge is reading your car. It asks GitHub for the latest version number and sends nothing about you or your car.",
                         fontSize = 14.sp, lineHeight = 20.sp, color = Ink.dim,
                     )
                 }
@@ -101,7 +101,7 @@ fun Settings(actions: Actions, onBack: () -> Unit, go: (Screen) -> Unit) {
         RowPanel(R.drawable.ic_web, "More from ${BuildConfig.DEVELOPER}", "Opens the website in your browser", actions.openWebsite)
         RowPanel(R.drawable.ic_heart, "Support a cause", "If this usucapio saved you some trouble (and some money) consider supporting a cause", { askCause = true })
         Body(
-            "OBD Bridge ${BuildConfig.VERSION_NAME}, by ${BuildConfig.DEVELOPER}. Not made or endorsed by RayNeo, Elm Electronics or any car maker.",
+            "HUD Bridge ${BuildConfig.VERSION_NAME}, by ${BuildConfig.DEVELOPER}. Not made or endorsed by RayNeo, Elm Electronics or any car maker.",
         )
     }
 }
@@ -138,8 +138,8 @@ private val FAQ = listOf(
     "Pairing fails" to "Try 1234, then 0000. If you paired it before, remove it in Android's Bluetooth settings and pair it again here.",
     "The car isn't answering" to "Turn the ignition on, not only the radio. Some cars only answer with the engine running, and older cars may not support OBD-II at all.",
     "The glasses don't connect" to "OBD HUD has to run on this same phone, inside the RayNeo AI App. Tap Start here first, then choose OBD as the speed source on OBD HUD's phone page.",
-    "It stops when the screen is off" to "Some phones close background apps to save battery. In Android's settings, open Apps, OBD Bridge, Battery, and allow background use.",
-    "A value is missing" to "OBD Bridge only shows what your car reports. Many cars leave out fuel level or oil temperature.",
+    "It stops when the screen is off" to "Some phones close background apps to save battery. In Android's settings, open Apps, HUD Bridge, Battery, and allow background use.",
+    "A value is missing" to "HUD Bridge only shows what your car reports. Many cars leave out fuel level or oil temperature.",
     "Range looks wrong" to "It's an estimate from your fuel level, tank size and recent consumption. Check the car details, then give it a few drives. Don't rely on it to reach the next fuel station.",
     "After the drive" to "Tap Stop. If the car stays parked for days, unplug the adapter, because it draws a little power from the battery.",
 )
@@ -181,7 +181,7 @@ fun Update(actions: Actions, onBack: () -> Unit) {
         Section("How to update")
         Body(
             "The button opens the release page on GitHub in your browser. Download the APK from there and open it to install it over this " +
-                "version. Your settings stay. OBD Bridge never downloads or installs anything by itself.",
+                "version. Your settings stay. HUD Bridge never downloads or installs anything by itself.",
         )
         Body("The page also has the APK's SHA-256 in a .sha256 file, so you can check that nobody changed the download on the way.")
     }
@@ -189,7 +189,7 @@ fun Update(actions: Actions, onBack: () -> Unit) {
 
 @Composable
 fun Licence(actions: Actions, onBack: () -> Unit) = Page("Open source licence", onBack) {
-    Body("OBD Bridge is open source. Copyright 2026 ${BuildConfig.DEVELOPER}.")
+    Body("HUD Bridge is open source. Copyright 2026 ${BuildConfig.DEVELOPER}.")
     Body(
         "Licensed under the Apache License, Version 2.0. You may use, copy, change and share it under that licence. It comes " +
             "without warranties or conditions of any kind.",

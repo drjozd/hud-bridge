@@ -1,10 +1,10 @@
-Last updated: 15 December 2026
+Last updated: 16 December 2026
 
-OBD Bridge is made by UsuCap.io. This policy covers the OBD Bridge app for Android.
+HUD Bridge is made by UsuCap.io. This policy covers the HUD Bridge app for Android.
 
 # The short version
 
-OBD Bridge works on your phone. It has no account, no ads and no analytics, and it sends nothing about you or your car to the developer or to anyone else. Its only use of the internet is an optional update check, which asks GitHub whether a newer version is out.
+HUD Bridge works on your phone. It has no account, no ads and no analytics, and it sends nothing about you or your car to the developer or to anyone else. Its only use of the internet is an optional update check, which asks GitHub whether a newer version is out.
 
 # What the app uses, and why
 
@@ -24,13 +24,13 @@ All of this stays in the app's own storage. It is left out of Android backups an
 
 # Who receives data
 
-While OBD Bridge is running, it offers the current readings to apps on the same phone through a connection that can't be reached from outside the phone. This is how the OBD HUD mini app, inside the RayNeo AI App, gets them. What it sends includes the adapter's Bluetooth name, but never its address. The RayNeo AI App has its own privacy policy.
+While HUD Bridge is running, it offers the current readings to apps on the same phone through a connection that can't be reached from outside the phone. This is how the OBD HUD mini app, inside the RayNeo AI App, gets them. What it sends includes the adapter's Bluetooth name, but never its address. The RayNeo AI App has its own privacy policy.
 
 If you tap Share the latest log, the log goes to the app or person you pick. Otherwise nothing is shared.
 
 # Update check
 
-Once a day at most, and never while it is reading your car, OBD Bridge asks GitHub (api.github.com) for the number of the latest OBD Bridge version. The request names the app and its version, for example OBD-Bridge/1.1.0. It contains no car readings, no device identifiers and no account. Like any website, GitHub sees your phone's internet address when it answers. GitHub's privacy statement covers that.
+Once a day at most, and never while it is reading your car, HUD Bridge asks GitHub (api.github.com) for the number of the latest HUD Bridge version. The request names the app and its version, for example HUD-Bridge/1.1.0. It contains no car readings, no device identifiers and no account. Like any website, GitHub sees your phone's internet address when it answers. GitHub's privacy statement covers that.
 
 If a newer version is out, the app shows what's new and a button that opens the release page in your browser. It never downloads or installs anything by itself.
 
@@ -50,7 +50,7 @@ You can refuse or withdraw any permission in Android's settings, change your car
 
 # Children
 
-OBD Bridge is meant for drivers and isn't directed at children.
+HUD Bridge is meant for drivers and isn't directed at children.
 
 # Changes and contact
 

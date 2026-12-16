@@ -15,11 +15,11 @@
   limitations under the License.
 -->
 <resources>
-    <string name="app_name">OBD Bridge</string>
+    <string name="app_name">HUD Bridge</string>
     <string name="channel_name">Connection to your car</string>
-    <string name="channel_description">Shown while OBD Bridge is reading your car. Has a Stop button.</string>
-    <string name="note_title">OBD Bridge is running</string>
-    <string name="note_title_demo">OBD Bridge demo</string>
+    <string name="channel_description">Shown while HUD Bridge is reading your car. Has a Stop button.</string>
+    <string name="note_title">HUD Bridge is running</string>
+    <string name="note_title_demo">HUD Bridge demo</string>
     <string name="note_starting">Starting</string>
     <string name="note_demo">Sending made-up numbers</string>
     <string name="stop">Stop</string>

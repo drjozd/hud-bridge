@@ -67,7 +67,7 @@ class MainActivity : ComponentActivity() {
             turnOnBluetooth = ::turnOnBluetooth,
             shareLog = ::shareLog,
             email = {
-                val subject = Uri.encode("OBD Bridge ${BuildConfig.VERSION_NAME}")
+                val subject = Uri.encode("HUD Bridge ${BuildConfig.VERSION_NAME}")
                 open(Intent(Intent.ACTION_SENDTO, "mailto:${BuildConfig.SUPPORT_EMAIL}?subject=$subject".toUri()))
             },
             openPrivacyPage = { open(Intent(Intent.ACTION_VIEW, BuildConfig.PRIVACY_URL.toUri())) },

@@ -78,7 +78,7 @@ fun Home(actions: Actions, go: (Screen) -> Unit) {
     }
 
     Page(
-        "OBD Bridge",
+        "HUD Bridge",
         action = { IconButton({ go(Screen.SETTINGS) }) { Icon(painterResource(R.drawable.ic_settings), "Settings", tint = Ink.dim) } },
         bottom = {
             when {

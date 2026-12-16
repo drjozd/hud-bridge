@@ -24,7 +24,7 @@ plugins {
 
 // Release signing. The key and its password never live in this project: make-release.ps1 asks for the password
 // and passes it on as environment variables for that one build.
-val keystorePath: String? = System.getenv("OBD_BRIDGE_KEYSTORE")
+val keystorePath: String? = System.getenv("HUD_BRIDGE_KEYSTORE")
 
 // Public details: privacy page, website, support address and the GitHub repository the update check asks.
 val release = Properties().apply { file("release.properties").inputStream().use { load(it) } }
@@ -52,9 +52,9 @@ android {
     signingConfigs {
         if (keystorePath != null) create("release") {
             storeFile = file(keystorePath)
-            storePassword = System.getenv("OBD_BRIDGE_STORE_PASSWORD")
-            keyAlias = System.getenv("OBD_BRIDGE_KEY_ALIAS") ?: "obd-bridge"
-            keyPassword = System.getenv("OBD_BRIDGE_KEY_PASSWORD") ?: System.getenv("OBD_BRIDGE_STORE_PASSWORD")
+            storePassword = System.getenv("HUD_BRIDGE_STORE_PASSWORD")
+            keyAlias = System.getenv("HUD_BRIDGE_KEY_ALIAS") ?: "hud-bridge"
+            keyPassword = System.getenv("HUD_BRIDGE_KEY_PASSWORD") ?: System.getenv("HUD_BRIDGE_STORE_PASSWORD")
         }
     }
 

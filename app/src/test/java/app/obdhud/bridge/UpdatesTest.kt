@@ -65,30 +65,30 @@ class UpdatesTest {
     }
 
     @Test fun readsGitHubsAnswer() {
-        val json = """{"tag_name":"v1.2.0","name":"OBD Bridge 1.2.0",
-            "html_url":"https://github.com/drjozd/obd-bridge/releases/tag/v1.2.0",
+        val json = """{"tag_name":"v1.2.0","name":"HUD Bridge 1.2.0",
+            "html_url":"https://github.com/drjozd/hud-bridge/releases/tag/v1.2.0",
             "body":"## Fixes\r\n- **Faster** start\r\n* Uses `ATSP6`"}"""
-        val r = Release.fromGitHub(json, "drjozd/obd-bridge")!!
+        val r = Release.fromGitHub(json, "drjozd/hud-bridge")!!
         assertEquals("v1.2.0", r.tag)
         assertEquals("1.2.0", r.version)
-        assertEquals("https://github.com/drjozd/obd-bridge/releases/tag/v1.2.0", r.url)
+        assertEquals("https://github.com/drjozd/hud-bridge/releases/tag/v1.2.0", r.url)
         assertEquals("Fixes\n• Faster start\n• Uses ATSP6", r.notes)
     }
 
     @Test fun pageLinkMustBeThisRepository() {
         val json = """{"tag_name":"v1.2.0","html_url":"https://example.com/evil.apk","body":null}"""
-        val r = Release.fromGitHub(json, "drjozd/obd-bridge")!!
-        assertEquals("https://github.com/drjozd/obd-bridge/releases/latest", r.url)
+        val r = Release.fromGitHub(json, "drjozd/hud-bridge")!!
+        assertEquals("https://github.com/drjozd/hud-bridge/releases/latest", r.url)
         assertEquals("", r.notes)
     }
 
     @Test fun answerWithoutTagIsIgnored() {
-        assertNull(Release.fromGitHub("""{"message":"Not Found"}""", "drjozd/obd-bridge"))
-        assertNull(Release.fromGitHub("not json", "drjozd/obd-bridge"))
+        assertNull(Release.fromGitHub("""{"message":"Not Found"}""", "drjozd/hud-bridge"))
+        assertNull(Release.fromGitHub("not json", "drjozd/hud-bridge"))
     }
 
     @Test fun savedReleaseRoundTrips() {
-        val r = Release("v1.2.0", "• One\n• Two", "https://github.com/drjozd/obd-bridge/releases/tag/v1.2.0")
+        val r = Release("v1.2.0", "• One\n• Two", "https://github.com/drjozd/hud-bridge/releases/tag/v1.2.0")
         assertEquals(r, Release.fromJson(r.toJson()))
         assertNull(Release.fromJson("{}"))
         assertNull(Release.fromJson(null))

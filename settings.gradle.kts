@@ -28,5 +28,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "obd-bridge"
+rootProject.name = "hud-bridge"
 include(":app")
